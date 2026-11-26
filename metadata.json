@@ -1,0 +1,6 @@
+{
+  "name": "FinanData — Gestão Financeira & Ciência de Dados",
+  "description": "Sistema computacional de controle financeiro com banco de dados SQLite, CRUD completo, indicadores estatísticos e análise de dados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
